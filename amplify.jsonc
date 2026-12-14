@@ -11,7 +11,10 @@
   },
   "backend": {
     "auth": {
-      "appName": "Amplify Notes"
+      "appName": "Amplify Notes",
+      "emailAndPassword": {
+        "enabled": true
+      }
     }
   }
 }
